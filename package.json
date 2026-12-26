@@ -1,0 +1,12 @@
+{
+  "name": "express-student-api",
+  "version": "1.0.0",
+  "description": "ASTU CSEC Development Division - Express 1 Student API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.0.0"
+  }
+}
